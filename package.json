@@ -1,0 +1,22 @@
+{
+  "name": "introduccion-a-sequelize",
+  "version": "1.0.0",
+  "description": "Un proyecto para aprender a usar Sequelize con MySQL.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "sequelize",
+    "mysql",
+    "orm"
+  ],
+  "author": "Eliana MongE",
+  "license": "ISC",
+  "dependencies": {
+    "mysql2": "^3.10.1",
+    "sequelize": "^6.37.3"
+  }
+}
